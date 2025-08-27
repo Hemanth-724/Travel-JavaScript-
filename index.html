@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - Your Travel Companion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-globe-americas"></i>
+                <span>Wanderlust</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <section id="home" class="section">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Discover Your Perfect Destination</h1>
+                <p class="hero-subtitle">Explore breathtaking beaches, ancient temples, and vibrant cultures around the world. Let us help you plan your next unforgettable adventure.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToRecommendations()">Explore Destinations</button>
+                    <button class="btn btn-secondary" onclick="scrollToContact()">Get Personalized Recommendations</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2074&q=80" alt="Travel Destination">
+            </div>
+        </div>
+
+        <!-- Recommendations Section -->
+        <div class="recommendations">
+            <h2 class="section-title">Featured Destinations</h2>
+            
+            <!-- Beach Recommendations -->
+            <div class="recommendation-category">
+                <h3 class="category-title">🏖️ Beach Paradise</h3>
+                <div class="destination-grid">
+                    <div class="destination-card">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80" alt="Maldives Beach">
+                        <div class="card-content">
+                            <h4>Maldives</h4>
+                            <p>Crystal clear waters, pristine white sand beaches, and overwater bungalows make this tropical paradise perfect for honeymooners and luxury seekers.</p>
+                            <div class="card-tags">
+                                <span class="tag">Luxury</span>
+                                <span class="tag">Romantic</span>
+                                <span class="tag">Water Sports</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Bali Beach">
+                        <div class="card-content">
+                            <h4>Bali, Indonesia</h4>
+                            <p>From the famous Kuta Beach to the serene Nusa Penida, Bali offers diverse beach experiences with rich culture and spiritual retreats.</p>
+                            <div class="card-tags">
+                                <span class="tag">Culture</span>
+                                <span class="tag">Surfing</span>
+                                <span class="tag">Spiritual</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Temple Recommendations -->
+            <div class="recommendation-category">
+                <h3 class="category-title">🕍 Sacred Temples</h3>
+                <div class="destination-grid">
+                    <div class="destination-card">
+                        <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Angkor Wat">
+                        <div class="card-content">
+                            <h4>Angkor Wat, Cambodia</h4>
+                            <p>The largest religious monument in the world, this ancient temple complex showcases the grandeur of the Khmer Empire with intricate carvings and stunning architecture.</p>
+                            <div class="card-tags">
+                                <span class="tag">Historical</span>
+                                <span class="tag">Architecture</span>
+                                <span class="tag">UNESCO</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Golden Temple">
+                        <div class="card-content">
+                            <h4>Golden Temple, India</h4>
+                            <p>The holiest shrine of Sikhism, Harmandir Sahib, glistens with gold and offers a spiritual experience with its sacred pool and community kitchen.</p>
+                            <div class="card-tags">
+                                <span class="tag">Spiritual</span>
+                                <span class="tag">Sikhism</span>
+                                <span class="tag">Community</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Country-based Recommendations -->
+            <div class="recommendation-category">
+                <h3 class="category-title">🌍 Country Highlights</h3>
+                <div class="destination-grid">
+                    <div class="destination-card">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Switzerland">
+                        <div class="card-content">
+                            <h4>Switzerland</h4>
+                            <p>From the majestic Alps to pristine lakes, Switzerland offers year-round adventures including skiing, hiking, and exploring charming cities like Zurich and Geneva.</p>
+                            <div class="card-tags">
+                                <span class="tag">Mountains</span>
+                                <span class="tag">Adventure</span>
+                                <span class="tag">Luxury</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Japan">
+                        <div class="card-content">
+                            <h4>Japan</h4>
+                            <p>A perfect blend of ancient traditions and modern innovation, Japan offers cherry blossoms, historic temples, cutting-edge technology, and world-class cuisine.</p>
+                            <div class="card-tags">
+                                <span class="tag">Culture</span>
+                                <span class="tag">Technology</span>
+                                <span class="tag">Cuisine</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Page -->
+    <section id="about" class="section">
+        <div class="about-container">
+            <h2 class="section-title">About Wanderlust</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Trusted Travel Companion</h3>
+                    <p>At Wanderlust, we believe that every journey should be extraordinary. Our mission is to connect travelers with their perfect destinations through personalized recommendations and comprehensive travel insights.</p>
+                    
+                    <h3>What We Offer</h3>
+                    <ul class="about-features">
+                        <li><i class="fas fa-map-marked-alt"></i> Curated destination recommendations</li>
+                        <li><i class="fas fa-user-friends"></i> Personalized travel planning</li>
+                        <li><i class="fas fa-camera"></i> High-quality destination imagery</li>
+                        <li><i class="fas fa-info-circle"></i> Detailed travel information</li>
+                        <li><i class="fas fa-heart"></i> Passion for authentic experiences</li>
+                    </ul>
+
+                    <h3>Our Story</h3>
+                    <p>Founded by passionate travelers, Wanderlust was born from the desire to make travel planning more accessible and enjoyable. We understand that every traveler is unique, and we're here to help you discover destinations that match your interests, budget, and travel style.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Travel Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Page -->
+    <section id="contact" class="section">
+        <div class="contact-container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Ready to start your next adventure? We'd love to hear from you! Send us a message and we'll help you plan the perfect trip.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@wanderlust.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Travel Street, Adventure City, AC 12345</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Wanderlust</h4>
+                <p>Your trusted travel companion for unforgettable adventures around the world.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wanderlust. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
